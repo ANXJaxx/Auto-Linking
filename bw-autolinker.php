@@ -2,7 +2,7 @@
 /**
  * Plugin Name: BW Empire Auto-Linker Pro
  * Description: Lightning-fast Redis internal linking engine. Features Word-Count Density & Tool Prioritization.
- * Version: 1.2.0
+ * Version: 1.2.1
  * Author: BW Empire
  */
 
@@ -77,7 +77,7 @@ function bw_text_render($args) {
 function bw_autolinker_options_page() {
     ?>
     <div class="wrap">
-        <h2>🚀 BW Empire Auto-Linker Pro</h2>
+        <h2>🚀 SEO Empire Auto-Linker Pro</h2>
         <p>This engine automatically scans your blog posts and specific ACF fields, injecting internal links in real-time using Redis caching and strict SEO density rules.</p>
         <form action="options.php" method="post">
             <?php
